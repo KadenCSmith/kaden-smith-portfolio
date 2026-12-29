@@ -17,3 +17,52 @@ header nav { flex-wrap: wrap; justify-content: flex-end; gap: 1.1rem; }
 .nav-menu > summary{display:inline-flex;align-items:center;gap:.55rem;white-space:nowrap}
 .nav-menu > summary span{float:none;display:inline-block;flex:none;line-height:1}
 .nav-menu[open] > summary span{transform:rotate(180deg)}
+
+/* December 2026: make project imagery, menu and mobile layout more usable. */
+.feature figure{margin:0}
+.project-copy p{font-size:15px;max-width:560px}
+.project-image{min-width:0}
+.project-image img{max-width:100%}
+.bike-image{min-height:0;background:#e5d8cb;overflow:hidden;border-radius:4px}
+.bike-image img{max-height:none;width:100%;height:auto;object-fit:contain}
+.bike-image .image-note,.pcb-image .image-note,.sim-image .image-note{background:#fffffff0;padding:5px 9px;max-width:calc(100% - 32px);left:16px;bottom:16px}
+.battery.current{height:auto;min-height:0;aspect-ratio:1.35;overflow:hidden}
+.battery.current img{height:100%;width:100%;max-height:none;object-fit:contain;transform:scale(1.45)}
+.battery.current .image-note{max-width:calc(100% - 32px);left:16px;bottom:16px}
+.pcb-image{min-height:0;aspect-ratio:1.23;background:#b1b1b1}
+.pcb-image img{max-height:none;object-fit:contain}
+.sim-image{min-height:0;aspect-ratio:16/9;background:#172f27}
+.sim-image img{max-height:none;object-fit:contain}
+.hero-links,.project-links{display:flex;flex-wrap:wrap;gap:12px 22px}
+.hero-links{flex-direction:column;flex-basis:200px;flex-shrink:0}
+.hero h1{margin-bottom:30px}
+.nav-menu{border:0;padding:0}
+.nav-dropdown{min-width:15rem;max-width:calc(100vw - 24px)}
+nav a:focus-visible,.text-link:focus-visible{outline-offset:3px}
+.nav-dropdown a{white-space:normal}
+.project-meta{font-size:12px}
+.fine{font-size:12px!important}
+.pipe-note .text-link{justify-self:start;align-self:start}
+.pipe-note h3,.project-copy h3,.web-grid h3{overflow-wrap:break-word}
+.about-section{padding:6rem 5vw;max-width:1050px}
+.contact h2{max-width:900px}
+.contact>a{overflow-wrap:anywhere}
+@media(max-width:760px){
+  header{gap:12px;align-items:flex-start}
+  header nav{gap:10px;max-width:none;align-items:flex-end;flex-direction:column}
+  .contact-nav{display:inline-block;font-size:12px}
+  .wordmark{min-width:0;font-size:18px}
+  .wordmark span{letter-spacing:1.2px}
+  .nav-dropdown{right:0;top:calc(100% + .5rem);min-width:0;width:min(230px,calc(100vw - 24px))}
+  .hero-links{margin-top:18px;gap:6px;align-items:flex-start}
+  .hero .text-link{margin-top:0}
+  .hero h1{font-size:clamp(42px,10vw,72px);margin:18px 0 24px}
+  .project-image{min-height:0}
+  .battery.current{height:auto;min-height:0}
+  .battery.current img{transform:scale(1.45)}
+  .project-image .image-note{font-size:10px}
+  .about-section{padding:4rem 6vw}
+  .about-section p{font-size:1rem}
+  .project-copy h3{font-size:clamp(27px,7.5vw,34px)}
+  .project-links{gap:8px 18px}
+}
