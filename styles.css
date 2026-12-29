@@ -66,3 +66,40 @@ nav a:focus-visible,.text-link:focus-visible{outline-offset:3px}
   .project-copy h3{font-size:clamp(27px,7.5vw,34px)}
   .project-links{gap:8px 18px}
 }
+
+/* Project galleries, December 2026 */
+.project-gallery{margin:-18px 0 62px;min-width:0}
+.gallery-heading{display:grid;grid-template-columns:1fr 1.3fr;align-items:baseline;gap:26px;margin:0 0 20px}
+.project-gallery h4{font-size:clamp(24px,2.5vw,34px);font-weight:500;line-height:1.14;letter-spacing:-.6px;margin:0 0 18px}
+.gallery-heading h4{margin:0}
+.gallery-heading p{font-size:15px;line-height:1.65;color:#526158;margin:0;max-width:640px}
+.gallery-grid{display:grid;gap:20px}
+.two-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+.board-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gallery-card{margin:0;min-width:0}
+.gallery-card a{display:block;background:#fff;overflow:hidden;border-radius:4px;transition:opacity .18s}
+.gallery-card a:hover{opacity:.88}
+.gallery-card a:focus-visible{outline:2px solid #254e3a;outline-offset:4px}
+.gallery-card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.board-gallery .gallery-card img{aspect-ratio:4/3;background:#fff}
+.gallery-card figcaption{display:flex;flex-direction:column;gap:4px;padding:12px 0 0;line-height:1.45;overflow-wrap:anywhere}
+.gallery-card figcaption strong{font-size:17px;font-weight:600}
+.gallery-card figcaption span{color:#526158;font-size:13px}
+.gallery-footnote{color:#526158;margin-top:17px}
+.compact-gallery{margin-bottom:52px}
+.compact-gallery .gallery-card img{aspect-ratio:16/10}
+.beacon-hero,.phoenix-image{min-height:0;overflow:hidden;border-radius:4px}
+.beacon-hero img,.phoenix-image img{width:100%;height:auto;max-height:none}
+.beacon-hero .image-note,.phoenix-image .image-note{background:#fffffff0;padding:5px 9px}
+.battery.modular-image img{transform:none;object-fit:contain}
+.bike-image{background:#f6f6f4}
+@media(max-width:760px){
+  .project-gallery{margin:0 0 44px}
+  .gallery-heading{grid-template-columns:1fr;gap:12px}
+  .gallery-grid{gap:20px}
+  .board-gallery,.two-gallery{grid-template-columns:1fr}
+  .gallery-card figcaption{padding-top:8px}
+  .gallery-card figcaption strong{font-size:16px}
+  .battery.modular-image img{transform:none}
+  .gallery-heading p{font-size:14px}
+}
