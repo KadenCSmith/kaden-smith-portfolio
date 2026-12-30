@@ -128,16 +128,11 @@ nav a:focus-visible,.text-link:focus-visible{outline-offset:3px}
 .bike-image {background:#e8dbcc}
 .project-image.copper {background:linear-gradient(125deg,#f8e0c9 0%,#e6d8c8 52%,#c5c0b8 100%);border-radius:4px;overflow:hidden}
 .project-image.copper img {mix-blend-mode:multiply;filter:sepia(.13) saturate(1.12);object-fit:contain}
-.phoenix-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
-.phoenix-grid img {aspect-ratio:3/2;object-fit:contain}
-.phoenix-image img {object-fit:contain}
-@media(max-width:1000px){.phoenix-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.phoenix-grid{grid-template-columns:1fr}}
 
-/* Presentation gallery and live labs */
-.phoenix-presentation .gallery-card img {
-  background: #fff;
-}
+.phoenix-image img {object-fit:contain}
+#phoenix-presentation .gallery-grid {margin-top:12px}
+
+/* Image pop-ups and live labs */
 .gallery-card a[data-lightbox] {
   position: relative;
   cursor: zoom-in;
