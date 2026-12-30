@@ -90,7 +90,7 @@ nav a:focus-visible,.text-link:focus-visible{outline-offset:3px}
 .compact-gallery .gallery-card img{aspect-ratio:16/10}
 .beacon-hero,.phoenix-image{min-height:0;overflow:hidden;border-radius:4px}
 .beacon-hero img,.phoenix-image img{width:100%;height:auto;max-height:none}
-.beacon-hero .image-note,.phoenix-image .image-note{background:#fffffff0;padding:5px 9px}
+.beacon-hero .image-note{background:#fffffff0;padding:5px 9px}
 .battery.modular-image img{transform:none;object-fit:contain}
 .bike-image{background:#f6f6f4}
 @media(max-width:760px){
@@ -129,7 +129,8 @@ nav a:focus-visible,.text-link:focus-visible{outline-offset:3px}
 .project-image.copper {background:linear-gradient(125deg,#f8e0c9 0%,#e6d8c8 52%,#c5c0b8 100%);border-radius:4px;overflow:hidden}
 .project-image.copper img {mix-blend-mode:multiply;filter:sepia(.13) saturate(1.12);object-fit:contain}
 
-.phoenix-image img {object-fit:contain}
+.phoenix-image img {display:block;object-fit:contain;border-radius:4px}
+.phoenix-image figcaption {margin:8px 0 0;color:#526158;font-size:13px}
 .phoenix-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
 .phoenix-grid img {aspect-ratio:4/3}
 @media (max-width:760px) {
